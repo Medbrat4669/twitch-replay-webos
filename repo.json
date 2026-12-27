@@ -1,0 +1,29 @@
+{
+  "paging": {
+    "page": 1,
+    "count": 1,
+    "maxPage": 1,
+    "itemsTotal": 1
+  },
+  "packages": [
+    {
+      "id": "com.local.vodchat",
+      "title": "Replay Chat",
+      "iconUri": "https://raw.githubusercontent.com/Medbrat4669/twitch-replay-webos/main/app/large.png",
+      "manifest": {
+        "id": "com.local.vodchat",
+        "title": "Replay Chat",
+        "iconUri": "https://raw.githubusercontent.com/Medbrat4669/twitch-replay-webos/main/app/large.png",
+        "version": "1.0.0",
+        "type": "web",
+        "appDescription": "Альфа-версия. Публичные записи Twitch с синхронным чатом, перемоткой и сохранением позиции. Проверено на LG 55UP77506LA, webOS SDK 6.3.2, прошивка 03.34.95.",
+        "sourceUrl": "https://github.com/Medbrat4669/twitch-replay-webos",
+        "rootRequired": false,
+        "ipkUrl": "https://github.com/Medbrat4669/twitch-replay-webos/releases/download/v1.0.0-alpha.1/com.local.vodchat_1.0.0_all.ipk",
+        "ipkHash": {
+          "sha256": "0afb071d883939a85ffb4e3972b359bb8af28029945535c558460058d5cec2ff"
+        }
+      }
+    }
+  ]
+}
