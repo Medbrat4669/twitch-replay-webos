@@ -1,0 +1,6 @@
+.DS_Store
+*.tgz
+*.ipk
+check.cjs
+node_modules/
+.env*

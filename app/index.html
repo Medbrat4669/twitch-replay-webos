@@ -1,0 +1,24 @@
+<!doctype html><html lang="ru"><meta charset="utf-8">
+<style>
+*{box-sizing:border-box}body{margin:0;color:#faf9ff;background:#11101b;font:28px Arial,sans-serif;overflow:hidden}
+[hidden]{display:none!important}main{padding:68px 100px;height:100vh;background:radial-gradient(ellipse at 90% 0,#39235d,transparent 58%)}
+h1{font-size:60px;margin:0 0 34px;letter-spacing:-2px}h1 span,b{color:#bf99ff}
+button,input{font:inherit;color:inherit;background:#292638;border:3px solid transparent;padding:19px 26px;border-radius:14px;margin:6px;vertical-align:middle}
+input{width:850px}button:hover,button:focus,input:focus{border-color:white;outline:none;background:#6542c3}
+#go{background:#7440df;width:205px}#msg{color:#cabce1;margin:34px 6px 20px}
+#list{height:690px;overflow:auto}#list button{display:flex;width:98%;align-items:center;text-align:left;padding:12px;margin-bottom:12px}
+#list img{width:216px;height:122px;background:#171421;border-radius:9px;margin-right:25px}
+#list span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}small{display:block;color:#cebfed;margin-top:12px}
+section{position:absolute;inset:0;background:black;display:flex;width:100%;height:100%}
+video{width:100%;min-width:0;height:100%}aside{width:474px;flex:none;padding:26px 20px;background:#171522}
+header{height:60px;color:#c5a6ff;font-weight:bold}#lines{height:966px;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;font-size:25px;line-height:1.28}
+#lines div{flex:none;overflow-wrap:anywhere;margin-top:9px}#lines img{height:32px;vertical-align:middle}
+footer{position:absolute;bottom:0;left:0;width:100%;background:linear-gradient(transparent,#090810 35%);padding:75px 40px 32px}
+#bar{background:#443e55;margin:22px 0;height:8px}#fill{background:#b083ff;height:100%}#status{position:absolute;left:60px;top:50px;background:#271e40;padding:20px;border-radius:14px}#status:empty{display:none}
+</style>
+<main><h1>Replay <span>Chat</span></h1>
+<input id="searchBox" placeholder="Ник на Twitch, номер записи или ссылка" autocomplete="off"><button id="go">Найти</button><button id="resume" hidden>Продолжить</button>
+<div id="msg">Введите ник канала, чтобы открыть его записи</div><div id="list"></div></main>
+<section hidden><video playsinline></video><aside><header>Чат записи</header><div id="lines"></div></aside>
+<div id="status"></div><footer><div id="title"></div><div id="bar"><div id="fill"></div></div><div id="info"></div></footer></section>
+<script src="hls.light.min.js"></script><script src="api.js"></script><script src="app.js"></script></html>
